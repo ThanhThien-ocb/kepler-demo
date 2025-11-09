@@ -34,3 +34,16 @@ artifacts/*.pkl
 *.tar.zst
 *.zip
 *.rar
+# virtual env & dumps & large artifacts
+kepler-env/
+*.zst
+*.tar
+*.tar.gz
+*.zip
+*.rar
+*.keras
+*.pkl
+artifacts/*.pkl
+execution_data/results/
+logs/
+tmp/
