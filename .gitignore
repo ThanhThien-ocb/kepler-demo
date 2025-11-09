@@ -25,3 +25,12 @@ kepler-env/
 venv/
 .env/
 so_pg13.tar.zst
+
+# ====== Ignore large auto-generated artifacts ======
+artifacts/*.pkl
+*.pkl
+*.keras
+*.tar
+*.tar.zst
+*.zip
+*.rar
