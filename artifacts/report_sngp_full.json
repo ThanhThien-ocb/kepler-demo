@@ -1,0 +1,14 @@
+{
+  "backend": "keras-sngp-full-rfgp",
+  "r2": -0.5388953685760498,
+  "mae": 9082.8701171875,
+  "rmse": 13960.8095703125,
+  "n_train": 1204,
+  "n_test": 302,
+  "best_val_loss": 1.3878452777862549,
+  "gpu": true,
+  "mixed_precision": true,
+  "use_sn": true,
+  "target": "log",
+  "num_random_features": 1024
+}

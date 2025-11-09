@@ -1,0 +1,12 @@
+{
+  "backend": "keras-huber",
+  "r2": 0.3210741877555847,
+  "mae": 6612.6748046875,
+  "rmse": 9272.934379148814,
+  "n_train": 1204,
+  "n_test": 302,
+  "best_val_loss": 0.31246066093444824,
+  "gpu": true,
+  "mixed_precision": true,
+  "use_sn": true
+}

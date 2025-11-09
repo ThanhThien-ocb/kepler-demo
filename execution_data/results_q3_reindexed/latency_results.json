@@ -1,0 +1,314 @@
+{
+  "q3_q3-001": [
+    {
+      "hint": null,
+      "latency_ms": 23066.585,
+      "elapsed_wall": 23265.54,
+      "status": "ok"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 10.0000) Rows(q1 1.0000) Rows(q2 10.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 10.0000) Rows(t2 1.0000) Rows(tq1 10.0000) Rows(tq2 10.0000) Rows(u1 10.0000) Rows(u2 1.0000) Leading(a1 tq2 t1 q1 u1 tq1 u2 s2 s1 q2 account t2) HashJoin(account q1) IndexScan(a1) Set(enable_hashjoin off)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 10.0000) Rows(q1 1.0000) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 100.0000) Rows(tq1 100.0000) Rows(tq2 100.0000) Rows(u1 1.0000) Rows(u2 0.0100) Leading(s2 tq1 u2 tq2 t2 u1 account q1 a1 q2 t1 s1) HashJoin(u1 tq2) SeqScan(s1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 0.0100) Rows(q1 0.0100) Rows(q2 100.0000) Rows(s1 1.0000) Rows(s2 0.0100) Rows(t1 100.0000) Rows(t2 1000.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 10.0000) Rows(u2 1.0000) Leading(s2 u2 s1 tq2 account t2 a1 q2 q1 tq1 t1 u1) MergeJoin(q1 s1) IndexScan(s1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 0.0100) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 0.0100) Rows(t2 10.0000) Rows(tq1 0.0100) Rows(tq2 1.0000) Rows(u1 10.0000) Rows(u2 0.0010) Leading(u1 u2 t2 tq2 t1 s2 a1 s1 q1 q2 tq1 account) NestLoop(s1 u1) IndexScan(q2) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 10.0000) Rows(q1 1.0000) Rows(q2 1.0000) Rows(s1 0.1000) Rows(s2 1.0000) Rows(t1 10.0000) Rows(t2 1.0000) Rows(tq1 0.0100) Rows(tq2 0.1000) Rows(u1 0.1000) Rows(u2 0.0010) Leading(s1 u1 a1 t1 s2 tq2 account q1 t2 q2 tq1 u2) HashJoin(t1 t2) IndexScan(s1) Set(enable_hashjoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 10.0000) Rows(account 0.0010) Rows(q1 100.0000) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 10.0000) Rows(t2 1.0000) Rows(tq1 1000.0000) Rows(tq2 0.1000) Rows(u1 0.0100) Rows(u2 1.0000) Leading(u1 tq1 s2 u2 q2 tq2 q1 a1 t1 account s1 t2) HashJoin(q1 u2) IndexScan(tq1) Set(enable_hashjoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    }
+  ],
+  "q3_q3-002": [
+    {
+      "hint": null,
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 1.0000) Rows(q2 10.0000) Rows(s1 10.0000) Rows(s2 10.0000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 10.0000) Rows(tq2 10.0000) Rows(u1 1.0000) Rows(u2 1.0000) Leading(s2 s1 a1 account t2 u2 q2 q1 tq1 tq2 t1 u1) MergeJoin(tq1 a1) SeqScan(t2) Set(enable_mergejoin off)",
+      "latency_ms": 53445.788,
+      "elapsed_wall": 53511.54,
+      "status": "ok"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1000.0000) Rows(q1 0.0100) Rows(q2 0.0100) Rows(s1 1.0000) Rows(s2 0.1000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 100.0000) Rows(u2 1.0000) Leading(t2 q1 s2 tq2 q2 u1 a1 t1 u2 account tq1 s1) MergeJoin(t2 q1) IndexScan(s1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 0.1000) Rows(q1 10.0000) Rows(q2 1.0000) Rows(s1 0.0010) Rows(s2 0.0100) Rows(t1 10.0000) Rows(t2 1.0000) Rows(tq1 10.0000) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 1.0000) Leading(q2 t1 t2 u1 tq2 s1 s2 a1 account u2 q1 tq1) HashJoin(s2 s1) IndexScan(tq1) Set(enable_hashjoin off)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 100.0000) Rows(account 100.0000) Rows(q1 1.0000) Rows(q2 0.1000) Rows(s1 10.0000) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 0.0010) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 1.0000) Leading(account tq2 a1 s1 t1 t2 q2 tq1 s2 u1 u2 q1) NestLoop(u2 account) SeqScan(u1) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 100.0000) Rows(account 1.0000) Rows(q1 1.0000) Rows(q2 1.0000) Rows(s1 100.0000) Rows(s2 1.0000) Rows(t1 100.0000) Rows(t2 100.0000) Rows(tq1 100.0000) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 0.0010) Leading(u2 account s1 u1 q2 a1 tq1 t2 q1 tq2 t1 s2) MergeJoin(u2 a1) IndexScan(a1) Set(enable_hashjoin off) Set(enable_mergejoin off)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 0.0100) Rows(account 1.0000) Rows(q1 1.0000) Rows(q2 0.0100) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 0.0010) Rows(t2 0.1000) Rows(tq1 0.0100) Rows(tq2 0.0010) Rows(u1 100.0000) Rows(u2 1.0000) Leading(s1 tq2 a1 q2 account t2 s2 u1 t1 tq1 q1 u2) NestLoop(u1 q2) SeqScan(u1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 100.0000) Rows(q1 0.0010) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 0.0010) Rows(tq1 0.0010) Rows(tq2 10.0000) Rows(u1 10.0000) Rows(u2 10.0000) Leading(tq1 t2 u2 t1 q1 s2 q2 u1 s1 a1 account tq2) HashJoin(t2 tq2) IndexScan(tq2) Set(enable_mergejoin off)",
+      "latency_ms": 25114.266,
+      "elapsed_wall": 25206.07,
+      "status": "ok"
+    },
+    {
+      "hint": "Rows(a1 0.1000) Rows(account 10.0000) Rows(q1 0.0010) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 0.0010) Rows(u1 0.0010) Rows(u2 100.0000) Leading(q1 account q2 u2 t1 s1 s2 tq2 t2 a1 u1 tq1) HashJoin(u2 q1) IndexScan(tq1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1000.0000) Rows(account 1000.0000) Rows(q1 1.0000) Rows(q2 100.0000) Rows(s1 0.0010) Rows(s2 1000.0000) Rows(t1 0.0100) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 1000.0000) Rows(u2 1.0000) Leading(tq1 q1 s2 t2 u2 tq2 a1 t1 s1 u1 account q2) MergeJoin(tq2 tq1) SeqScan(t1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 100.0000) Rows(q1 1.0000) Rows(q2 10.0000) Rows(s1 0.1000) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 0.1000) Leading(s2 u2 a1 t2 tq2 account s1 q2 u1 q1 t1 tq1) NestLoop(q2 a1) SeqScan(a1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 0.0100) Rows(q1 1000.0000) Rows(q2 1.0000) Rows(s1 100.0000) Rows(s2 10.0000) Rows(t1 0.1000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 0.0100) Leading(a1 t2 s2 q1 tq1 tq2 t1 u2 q2 account u1 s1) MergeJoin(q2 q1) IndexScan(u2) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    }
+  ],
+  "q3_q3-003": [
+    {
+      "hint": null,
+      "latency_ms": 21393.434,
+      "elapsed_wall": 21497.46,
+      "status": "ok"
+    },
+    {
+      "hint": "Rows(a1 0.1000) Rows(account 10.0000) Rows(q1 0.0100) Rows(q2 1000.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 0.0100) Rows(t2 10.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 0.0100) Rows(u2 1.0000) Leading(s2 tq2 t1 tq1 u1 q1 a1 s1 q2 account t2 u2) HashJoin(t2 a1) SeqScan(t1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 0.0010) Rows(q1 1.0000) Rows(q2 0.1000) Rows(s1 1.0000) Rows(s2 0.1000) Rows(t1 0.0010) Rows(t2 1.0000) Rows(tq1 0.1000) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 1.0000) Leading(u2 tq2 u1 t1 t2 q1 account s2 tq1 s1 q2 a1) NestLoop(account t1) IndexScan(tq2) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 1.0000) Rows(q2 10.0000) Rows(s1 0.1000) Rows(s2 0.0010) Rows(t1 0.1000) Rows(t2 1.0000) Rows(tq1 0.1000) Rows(tq2 1.0000) Rows(u1 100.0000) Rows(u2 0.0010) Leading(account t2 s1 q2 s2 q1 tq1 a1 tq2 t1 u1 u2) MergeJoin(u1 s1) SeqScan(u1) Set(enable_hashjoin off)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 10.0000) Rows(q1 0.1000) Rows(q2 10.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 1000.0000) Rows(tq1 1.0000) Rows(tq2 1000.0000) Rows(u1 1.0000) Rows(u2 100.0000) Leading(tq2 u2 u1 s1 tq1 s2 q1 t1 a1 account t2 q2) NestLoop(s2 a1) SeqScan(tq1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 10.0000) Rows(account 0.0010) Rows(q1 1.0000) Rows(q2 0.0010) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 0.0010) Rows(t2 0.0010) Rows(tq1 1000.0000) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 100.0000) Leading(q2 s1 q1 tq2 u2 t2 a1 t1 u1 account tq1 s2) MergeJoin(t2 a1) IndexScan(t2) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 10.0000) Rows(q1 1000.0000) Rows(q2 1.0000) Rows(s1 10.0000) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 0.0100) Rows(tq2 10.0000) Rows(u1 1.0000) Rows(u2 1.0000) Leading(tq1 u2 t1 tq2 q2 account s2 q1 a1 t2 u1 s1) MergeJoin(q2 u2) IndexScan(s1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 1.0000) Rows(q2 100.0000) Rows(s1 100.0000) Rows(s2 0.1000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 0.0100) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 100.0000) Leading(q1 s1 u1 t2 q2 u2 account t1 tq1 tq2 s2 a1) NestLoop(q1 a1) IndexScan(tq1) Set(enable_hashjoin off) Set(enable_mergejoin off)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1000.0000) Rows(account 1.0000) Rows(q1 0.0100) Rows(q2 1.0000) Rows(s1 0.1000) Rows(s2 1000.0000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 0.0010) Rows(u2 1.0000) Leading(u2 t2 tq2 a1 t1 s1 q1 q2 u1 s2 tq1 account) HashJoin(s1 u1) IndexScan(s1) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": 13605.29,
+      "elapsed_wall": 13672.43,
+      "status": "ok"
+    },
+    {
+      "hint": "Rows(a1 1000.0000) Rows(account 100.0000) Rows(q1 1000.0000) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 1000.0000) Rows(tq1 100.0000) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 1.0000) Leading(a1 q2 u1 s2 tq2 account tq1 t1 s1 u2 t2 q1) HashJoin(u1 account) SeqScan(account) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 10.0000) Rows(account 1.0000) Rows(q1 100.0000) Rows(q2 0.0100) Rows(s1 100.0000) Rows(s2 1.0000) Rows(t1 1000.0000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 1000.0000) Rows(u2 1.0000) Leading(s2 u2 t1 tq1 u1 q2 account a1 t2 q1 tq2 s1) MergeJoin(q2 t1) IndexScan(account)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 0.1000) Rows(q2 1.0000) Rows(s1 0.0100) Rows(s2 1000.0000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 0.0100) Leading(s1 t2 account u1 t1 a1 s2 tq2 q2 q1 u2 tq1) MergeJoin(u2 q2) SeqScan(u2) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    }
+  ],
+  "q3_q3-004": [
+    {
+      "hint": null,
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 10.0000) Rows(account 1.0000) Rows(q1 0.0010) Rows(q2 0.0100) Rows(s1 1.0000) Rows(s2 10.0000) Rows(t1 1.0000) Rows(t2 1000.0000) Rows(tq1 1.0000) Rows(tq2 10.0000) Rows(u1 1.0000) Rows(u2 100.0000) Leading(tq2 u2 account s1 t1 a1 q1 q2 u1 s2 t2 tq1) NestLoop(tq1 tq2) SeqScan(tq1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 0.1000) Rows(account 1000.0000) Rows(q1 0.0100) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 0.0100) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 100.0000) Rows(u1 0.0100) Rows(u2 1.0000) Leading(t2 u2 tq1 a1 u1 s1 tq2 account t1 s2 q2 q1) NestLoop(a1 q1) SeqScan(q2) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 1.0000) Rows(q2 1.0000) Rows(s1 0.1000) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 100.0000) Rows(tq1 10.0000) Rows(tq2 0.0010) Rows(u1 1000.0000) Rows(u2 1.0000) Leading(u2 t2 tq1 tq2 account q1 q2 s2 u1 a1 s1 t1) MergeJoin(t1 s2) IndexScan(t2)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 0.0010) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 1000.0000) Rows(tq1 0.0100) Rows(tq2 1000.0000) Rows(u1 0.1000) Rows(u2 10.0000) Leading(tq1 tq2 u1 t1 u2 account s1 s2 a1 q2 q1 t2) HashJoin(account s1) SeqScan(u2) Set(enable_hashjoin off)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 100.0000) Rows(q1 0.0010) Rows(q2 1000.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 0.0010) Rows(t2 0.0100) Rows(tq1 0.0010) Rows(tq2 100.0000) Rows(u1 1.0000) Rows(u2 1.0000) Leading(q2 t1 s1 u2 s2 a1 tq1 account t2 q1 u1 tq2) HashJoin(q1 t1) IndexScan(tq1) Set(enable_mergejoin off)",
+      "latency_ms": 41307.444,
+      "elapsed_wall": 41383.45,
+      "status": "ok"
+    },
+    {
+      "hint": "Rows(a1 1000.0000) Rows(account 0.1000) Rows(q1 1000.0000) Rows(q2 1000.0000) Rows(s1 10.0000) Rows(s2 1.0000) Rows(t1 0.0010) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 0.1000) Leading(u2 q2 s2 account q1 u1 tq2 a1 tq1 t2 s1 t1) HashJoin(a1 tq1) IndexScan(q1) Set(enable_mergejoin off)",
+      "latency_ms": 51756.24,
+      "elapsed_wall": 51828.78,
+      "status": "ok"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 0.0010) Rows(q2 100.0000) Rows(s1 0.1000) Rows(s2 100.0000) Rows(t1 1000.0000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 1000.0000) Rows(u2 1000.0000) Leading(s1 t2 q2 account a1 q1 tq1 u1 tq2 s2 u2 t1) HashJoin(q1 q2) SeqScan(account) Set(enable_hashjoin off)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 0.0100) Rows(q2 1.0000) Rows(s1 100.0000) Rows(s2 0.0100) Rows(t1 0.0010) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 0.0010) Leading(tq2 u1 t1 tq1 account q2 s1 s2 t2 a1 q1 u2) MergeJoin(q1 u1) SeqScan(u2) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 0.0100) Rows(q2 10.0000) Rows(s1 1.0000) Rows(s2 1000.0000) Rows(t1 1000.0000) Rows(t2 1.0000) Rows(tq1 0.0100) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 1.0000) Leading(q1 q2 u2 account s1 a1 t1 t2 s2 tq2 u1 tq1) NestLoop(tq1 q1) IndexScan(t2) Set(enable_hashjoin off) Set(enable_mergejoin off)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 1000.0000) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 0.0010) Rows(t2 0.0010) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 0.1000) Rows(u2 0.1000) Leading(q2 u2 u1 tq1 t1 tq2 t2 account a1 s2 q1 s1) HashJoin(t1 u2) SeqScan(q2) Set(enable_hashjoin off) Set(enable_mergejoin off)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 10.0000) Rows(account 0.0100) Rows(q1 1000.0000) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 1000.0000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 100.0000) Rows(u1 1.0000) Rows(u2 1.0000) Leading(s2 u1 tq1 u2 s1 t2 q1 t1 a1 tq2 q2 account) MergeJoin(a1 account) IndexScan(account) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    }
+  ],
+  "q3_q3-005": [
+    {
+      "hint": null,
+      "latency_ms": 21020.497,
+      "elapsed_wall": 21129.18,
+      "status": "ok"
+    },
+    {
+      "hint": "Rows(a1 0.0010) Rows(account 1.0000) Rows(q1 1000.0000) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 0.0010) Rows(t1 0.0010) Rows(t2 1.0000) Rows(tq1 100.0000) Rows(tq2 1.0000) Rows(u1 0.0010) Rows(u2 0.1000) Leading(s2 q1 tq2 t2 t1 account u1 u2 tq1 s1 a1 q2) NestLoop(tq1 t2) IndexScan(tq1) Set(enable_mergejoin off)",
+      "latency_ms": 16607.628,
+      "elapsed_wall": 16680.86,
+      "status": "ok"
+    },
+    {
+      "hint": "Rows(a1 0.0010) Rows(account 1.0000) Rows(q1 1.0000) Rows(q2 100.0000) Rows(s1 1.0000) Rows(s2 0.1000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1000.0000) Rows(u1 1.0000) Rows(u2 1.0000) Leading(t2 s2 q1 u2 s1 a1 tq2 tq1 t1 q2 account u1) NestLoop(q2 t2) SeqScan(tq2) Set(enable_hashjoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1000.0000) Rows(q1 0.0100) Rows(q2 1.0000) Rows(s1 1000.0000) Rows(s2 0.1000) Rows(t1 0.0010) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 0.0100) Rows(u2 0.0010) Leading(t2 a1 account tq2 tq1 s2 t1 s1 u1 q2 q1 u2) MergeJoin(a1 tq2) IndexScan(tq1) Set(enable_hashjoin off) Set(enable_mergejoin off)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 0.1000) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 0.0010) Rows(t1 1.0000) Rows(t2 100.0000) Rows(tq1 1.0000) Rows(tq2 10.0000) Rows(u1 0.0010) Rows(u2 100.0000) Leading(t1 u1 tq2 a1 tq1 s2 q1 u2 account s1 t2 q2) MergeJoin(t2 u2) SeqScan(u2) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 0.1000) Rows(q1 1.0000) Rows(q2 1000.0000) Rows(s1 100.0000) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 10.0000) Rows(u1 10.0000) Rows(u2 1000.0000) Leading(s1 t2 q2 t1 q1 tq2 tq1 s2 u2 a1 u1 account) MergeJoin(tq1 account) IndexScan(s1) Set(enable_nestloop on)",
+      "latency_ms": 20702.619,
+      "elapsed_wall": 20820.32,
+      "status": "ok"
+    },
+    {
+      "hint": "Rows(a1 0.0010) Rows(account 1.0000) Rows(q1 100.0000) Rows(q2 0.1000) Rows(s1 1.0000) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 0.0100) Rows(tq1 1.0000) Rows(tq2 0.1000) Rows(u1 1.0000) Rows(u2 0.0100) Leading(q2 account a1 tq1 t1 u1 s1 t2 tq2 u2 s2 q1) HashJoin(s1 t2) IndexScan(s2) Set(enable_mergejoin off)",
+      "latency_ms": 14491.35,
+      "elapsed_wall": 14560.53,
+      "status": "ok"
+    },
+    {
+      "hint": "Rows(a1 1000.0000) Rows(account 10.0000) Rows(q1 0.1000) Rows(q2 10.0000) Rows(s1 0.0010) Rows(s2 1.0000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 1.0000) Rows(u1 1000.0000) Rows(u2 0.0100) Leading(q1 s2 q2 account tq1 u2 s1 a1 t2 t1 tq2 u1) NestLoop(s2 q1) SeqScan(s1) Set(enable_hashjoin off)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 0.1000) Rows(account 1000.0000) Rows(q1 100.0000) Rows(q2 1.0000) Rows(s1 1.0000) Rows(s2 100.0000) Rows(t1 0.1000) Rows(t2 1.0000) Rows(tq1 0.1000) Rows(tq2 10.0000) Rows(u1 1.0000) Rows(u2 1.0000) Leading(u2 q2 u1 s2 t2 account q1 a1 t1 tq1 s1 tq2) MergeJoin(s1 tq1) IndexScan(t2) Set(enable_mergejoin off)",
+      "latency_ms": 14388.775,
+      "elapsed_wall": 14459.06,
+      "status": "ok"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 10.0000) Rows(q1 1.0000) Rows(q2 1.0000) Rows(s1 0.0100) Rows(s2 1.0000) Rows(t1 10.0000) Rows(t2 1.0000) Rows(tq1 100.0000) Rows(tq2 1.0000) Rows(u1 1.0000) Rows(u2 0.1000) Leading(t1 u1 s1 u2 t2 q2 s2 tq2 a1 account tq1 q1) MergeJoin(a1 t2) SeqScan(q1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 1.0000) Rows(account 1.0000) Rows(q1 1.0000) Rows(q2 0.0100) Rows(s1 0.0010) Rows(s2 1.0000) Rows(t1 10.0000) Rows(t2 1.0000) Rows(tq1 0.0100) Rows(tq2 100.0000) Rows(u1 0.1000) Rows(u2 1.0000) Leading(q1 t1 u2 tq2 u1 s2 s1 t2 a1 account q2 tq1) NestLoop(s2 tq2) SeqScan(t1) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 0.0100) Rows(account 1.0000) Rows(q1 1.0000) Rows(q2 10.0000) Rows(s1 1.0000) Rows(s2 1000.0000) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 100.0000) Rows(tq2 1.0000) Rows(u1 10.0000) Rows(u2 1.0000) Leading(account s2 t1 a1 u2 s1 tq2 tq1 t2 q1 q2 u1) HashJoin(u1 s2) SeqScan(q2) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 0.0010) Rows(account 1.0000) Rows(q1 100.0000) Rows(q2 1000.0000) Rows(s1 1.0000) Rows(s2 10.0000) Rows(t1 1.0000) Rows(t2 0.0100) Rows(tq1 1.0000) Rows(tq2 1000.0000) Rows(u1 0.0100) Rows(u2 0.1000) Leading(t1 q2 tq2 account u2 s1 u1 tq1 t2 a1 s2 q1) MergeJoin(a1 t1) IndexScan(account) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 100.0000) Rows(account 1.0000) Rows(q1 10.0000) Rows(q2 0.0100) Rows(s1 1.0000) Rows(s2 0.0010) Rows(t1 1.0000) Rows(t2 1.0000) Rows(tq1 1.0000) Rows(tq2 0.0100) Rows(u1 0.0010) Rows(u2 1.0000) Leading(s2 account t2 s1 a1 t1 u2 tq2 q2 q1 u1 tq1) MergeJoin(t1 q2) IndexScan(q1) Set(enable_hashjoin off) Set(enable_mergejoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    },
+    {
+      "hint": "Rows(a1 0.0010) Rows(account 0.0010) Rows(q1 1000.0000) Rows(q2 0.0100) Rows(s1 0.0100) Rows(s2 10.0000) Rows(t1 1.0000) Rows(t2 1000.0000) Rows(tq1 1.0000) Rows(tq2 1000.0000) Rows(u1 0.1000) Rows(u2 1.0000) Leading(t1 tq2 q2 account u1 s2 tq1 u2 q1 s1 a1 t2) NestLoop(a1 tq2) SeqScan(a1) Set(enable_hashjoin off) Set(enable_nestloop on)",
+      "latency_ms": null,
+      "status": "timeout"
+    }
+  ]
+}

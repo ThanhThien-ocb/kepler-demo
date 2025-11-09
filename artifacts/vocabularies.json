@@ -1,0 +1,17 @@
+{
+  "node_types": [
+    "Aggregate",
+    "Bitmap Heap Scan",
+    "Bitmap Index Scan",
+    "Hash",
+    "Hash Join",
+    "Index Only Scan",
+    "Index Scan",
+    "Materialize",
+    "Memoize",
+    "Merge Join",
+    "Nested Loop",
+    "Seq Scan",
+    "Sort"
+  ]
+}

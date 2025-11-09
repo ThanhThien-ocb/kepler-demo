@@ -1,0 +1,12 @@
+{
+  "backend": "keras-sngp-gaussian-head",
+  "r2": 0.0002040863037109375,
+  "mae": 2.806732416152954,
+  "rmse": 3.1466546058654785,
+  "n_train": 935,
+  "n_test": 234,
+  "best_val_loss": 1.4715230464935303,
+  "gpu": true,
+  "mixed_precision": true,
+  "use_sn": true
+}
